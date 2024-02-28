@@ -4,4 +4,4 @@ This is the place to go to find out how to install the software, use the tool, t
 
 [Installation](https://github.com/aldendy/demeter-recipes/wiki/Installation)
 
-[Quickstart]
+[Quickstart](https://github.com/aldendy/demeter-recipes/wiki/Quickstart)
