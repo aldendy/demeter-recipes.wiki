@@ -25,10 +25,18 @@ To successfully offer these features, this code will take the following approach
 * Evaluation class
      * This class returns information needed by the user
      * One function takes a list of recipes and creates a grocery list
+* Calendar class
+     * Dictionary of day objects
+     * The keys are date objects
+     * The values are day objects
+* Day class
+     * Contains a dictionary of meal names (keys) and a list of recipe objects
 * Library class
      * Contains a dictionary of recipes where the key is the recipe name, and the value is a Recipe class
      * Has customizable properties like name
      * Multiple libraries are possible for organization
+* Meal class
+     * One pr
 * Recipe class
      * Each recipe will be contained in a recipe class
      * Each recipe instance has a multiplier property setting a multiple of the ingredients
