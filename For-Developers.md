@@ -16,4 +16,15 @@ To focus development work, I'm listing all the target functionality here. This a
 
 # Data structures
 
-To assist others in understanding how the internals of the code work, I'm documenting that here.
+To successfully offer these features, this code will take the following approach with the data.
+
+* Library class
+     * Contains a dictionary of recipes where the key is the recipe name, and the value is a Recipe class
+* Recipe class
+     * Each recipe will be contained in a recipe class
+     * The recipe contains a dictionary of ingredients
+          * The keys are the ingredients
+          * The values are a tuple of the numeric amount and unit
+     * It also contains an array of instructions
+          * If the array contains one element, the instructions are in paragraph form
+          * If the array has more than one element, it is shown in multiple steps
