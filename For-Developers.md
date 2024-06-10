@@ -18,12 +18,16 @@ To focus development work, I'm listing all the target functionality here. This a
 
 To successfully offer these features, this code will take the following approach with the data.
 
+* Evaluation class
+     * This class returns information needed by the user
+     * One function takes a list of recipes and creates a grocery list
 * Library class
      * Contains a dictionary of recipes where the key is the recipe name, and the value is a Recipe class
      * Has customizable properties like name
      * Multiple libraries are possible for organization
 * Recipe class
      * Each recipe will be contained in a recipe class
+     * Each recipe instance has a multiplier property setting a multiple of the ingredients
      * The recipe contains a dictionary of ingredients
           * The keys are the ingredients
           * The values are a tuple of the numeric amount and unit
