@@ -18,6 +18,10 @@ To focus development work, I'm listing all the target functionality here. This a
 
 To successfully offer these features, this code will take the following approach with the data.
 
+* Scraper Class
+     * This class gets recipes from the web and formats them for inclusion in the library
+     * Handles the customized nature of each web source and extracts the data
+     * Get function returns a recipe class
 * Evaluation class
      * This class returns information needed by the user
      * One function takes a list of recipes and creates a grocery list
