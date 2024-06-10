@@ -20,6 +20,8 @@ To successfully offer these features, this code will take the following approach
 
 * Library class
      * Contains a dictionary of recipes where the key is the recipe name, and the value is a Recipe class
+     * Has customizable properties like name
+     * Multiple libraries are possible for organization
 * Recipe class
      * Each recipe will be contained in a recipe class
      * The recipe contains a dictionary of ingredients
