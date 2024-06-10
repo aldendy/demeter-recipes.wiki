@@ -25,11 +25,12 @@ To successfully offer these features, this code will take the following approach
 * Evaluation class
      * This class returns information needed by the user
      * One function takes a list of recipes and creates a grocery list
+     * Another function examines a list of recipes and determines their cost
 * Calendar class
      * Dictionary of day objects
      * The keys are date objects
      * The values are day objects
-     * Also has a dictionary of date objects (keys) and booleans (values) specifying shopping trips
+     * Also has a dictionary of date objects (keys) and Boolean (values) specifying shopping trips
 * Day class
      * Contains a dictionary of meal names (keys) and a list of recipe objects
      * We store recipe object instances to allow the user to customize recipes on a given day (from the base recipe)
