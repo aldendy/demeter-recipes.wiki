@@ -29,14 +29,14 @@ To successfully offer these features, this code will take the following approach
      * Dictionary of day objects
      * The keys are date objects
      * The values are day objects
+     * Also has a dictionary of date objects (keys) and booleans (values) specifying shopping trips
 * Day class
      * Contains a dictionary of meal names (keys) and a list of recipe objects
+     * We store recipe object instances to allow the user to customize recipes on a given day (from the base recipe)
 * Library class
      * Contains a dictionary of recipes where the key is the recipe name, and the value is a Recipe class
      * Has customizable properties like name
      * Multiple libraries are possible for organization
-* Meal class
-     * One pr
 * Recipe class
      * Each recipe will be contained in a recipe class
      * Each recipe instance has a multiplier property setting a multiple of the ingredients
