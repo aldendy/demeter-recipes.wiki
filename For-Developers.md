@@ -40,10 +40,14 @@ To successfully offer these features, this code will take the following approach
      * Multiple libraries are possible for organization
 * Recipe class
      * Each recipe will be contained in a recipe class
+     * Instances of the recipe are added to the calendar to allow for customizing of each meal
      * Each recipe instance has a multiplier property setting a multiple of the ingredients
-     * The recipe contains a dictionary of ingredients
-          * The keys are the ingredients
-          * The values are a tuple of the numeric amount and unit
-     * It also contains an array of instructions
-          * If the array contains one element, the instructions are in paragraph form
-          * If the array has more than one element, it is shown in multiple steps
+     * The recipe contains a dictionary of ingredients and instructions
+* Ingredient object
+     * Contains a value for the amount and a unit object
+     * Contains a conversion class that holds methods for unit conversions
+          * Takes the value and unit of the current class as an argument
+          * Returns an Ingredient object with a different value and unit
+* Types
+     * Units are all a set of types (tbsp, cup, gram, oz, etc.)
+     * String instructions that can be stored in series with ingredients
