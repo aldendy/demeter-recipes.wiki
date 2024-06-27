@@ -51,3 +51,12 @@ To successfully offer these features, this code will take the following approach
 * Types
      * Units are all a set of types (tbsp, cup, gram, oz, etc.)
      * String instructions that can be stored in series with ingredients
+
+# Unit conversions
+
+* We need classes of every common measurement unit
+     * length
+     * volume
+     * mass
+     * integer name for things like eggs
+* It must initialize with any unit and convert to any other
