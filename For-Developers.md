@@ -58,5 +58,6 @@ To successfully offer these features, this code will take the following approach
      * length
      * volume
      * mass
+     * temperature
      * integer name for things like eggs
 * It must initialize with any unit and convert to any other
