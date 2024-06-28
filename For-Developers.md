@@ -44,10 +44,12 @@ To successfully offer these features, this code will take the following approach
      * Each recipe instance has a multiplier property setting a multiple of the ingredients
      * The recipe contains a dictionary of ingredients and instructions
 * Ingredient object
-     * Contains a value for the amount and a unit object
+     * Contains a value for the amount and a unit object and a name for the ingredient
      * Contains a conversion class that holds methods for unit conversions
           * Takes the value and unit of the current class as an argument
           * Returns an Ingredient object with a different value and unit
+          * If the ingredients are dissimilar, then combine the names with a '+' to indicate a mixture
+     * If the units are technically incompatible (g + tablespoons for example), then use material properties to convert and combine
 * Types
      * Units are all a set of types (tbsp, cup, gram, oz, etc.)
      * String instructions that can be stored in series with ingredients
